@@ -1,1 +1,1 @@
-Welcome to the stl wiki!
+[(2015-09-24) Day 0: "Non smoking room. No tobacco smell. That's a nice consideration for the business traveller."](/97jaz/stl/wiki/Day-0:-"Non-smoking-room.-No-tobacco-smell.-That's-a-nice-consideration-for-the-business-traveller.")
