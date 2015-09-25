@@ -6,5 +6,9 @@ From the light rail station atop the airport parking lot, St. Louis looks like a
 
 When I got off the train, the air smelled of smoke, as if someone had set a hotel on fire to celebrate my arrival. (I literally just found out that the smoke was caused by a house explosion, according to the local NBC affiliate. I have the television on as I write this. Oddly, I can't seem to find anything about it on the web.) Speaking of hotels, I'm happy with mine. Aside from a poster over the bed, which does not belong over a bed,<sup><strong>*</strong></sup> this is a very pleasant room. I'm on the fifteenth floor, and my window overlooks some plutocrat's penthouse. But (as Dale Cooper tells Diane) the true test of any hotel, as you know, is that morning cup of coffee, which I'll be getting back to you about... well, tomorrow morning.
 
+[2015-09-25T08:26:XX-05:00 [America/Chicago]
+
+This in-room coffee maker seems like a clever contraption, and its product might meet some USDA definition of coffee, but I don't think I'll be using it again.
+
 ---
 <sup><strong>*</strong></sup>![poster](/97jaz/stl/raw/master/images/poster.png)
