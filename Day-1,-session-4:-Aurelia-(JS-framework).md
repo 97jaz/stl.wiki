@@ -6,7 +6,7 @@
     - Sadé and The Outfield at the mysterious, not-yet-open festival across the street
 
 - My first concession to πράξις
-- First thing I learn is that Aurelia is an alpha
+- First thing I learn is that Aurelia is in alpha
 - [My basic understanding is that Aurelia's selling point is that it makes use of newer JS functionality.]
 - Template language + view models + data binding
 - Binding: `:label for="firstname" value.bind("firstname")` (something like that)
