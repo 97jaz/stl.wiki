@@ -1,3 +1,5 @@
+2015-09-25T10:10:00-05:00 [America/Chicago]
+
 - "This presentation is rated G, but there will be short, intensive bursts of LISP code."
 - The speaker is:
 -- cutting her lawn
