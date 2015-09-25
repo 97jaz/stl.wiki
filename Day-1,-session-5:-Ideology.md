@@ -7,18 +7,18 @@
 - Ideology (unknown knowns)
 
 - Types and tests
--- Claim: "Python needs tests, because there's no type checker."
--- Claim: "I write tests anyway, so I don't need a type checker."
--- So, either types & tests are equivalent, or both of these people are wrong.
+  * Claim: "Python needs tests, because there's no type checker."
+  * Claim: "I write tests anyway, so I don't need a type checker."
+  * So, either types & tests are equivalent, or both of these people are wrong.
 
--- The dynamic programmer's perspective
---- "What will happen if I pass in `null`? The ever-present question..."
---- What happens if I pass in negatives, dates, etc.
---- Obvious conclusion, examples don't prove anything about categories of behavior.
--- The static (ML, Haskell) programmer's perspective
---- Well, we *can't* pass in dates, null, etc.
---- But what about negative numbers or numbers > 1?
----- [Of course, some type systems can check this. ML cannot.]
+  * The dynamic programmer's perspective
+    - "What will happen if I pass in `null`? The ever-present question..."
+    - What happens if I pass in negatives, dates, etc.
+    - Obvious conclusion, examples don't prove anything about categories of behavior.
+  * The static (ML, Haskell) programmer's perspective
+    -  Well, we *can't* pass in dates, null, etc.
+    - But what about negative numbers or numbers > 1?
+      *  [Of course, some type systems can check this. ML cannot.]
 
 - "Python needs tests..." => "Correctness comes exclusively from categories" ("which would be true, if you had an arbitrarily powerful type system")
 - "I write tests anyway" => "Correctness comes exclusively fom examples"
