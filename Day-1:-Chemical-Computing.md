@@ -1,0 +1,1 @@
+- "This presentation is rated G, but there will be short, intensive bursts of LISP code."
