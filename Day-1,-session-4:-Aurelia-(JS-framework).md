@@ -4,6 +4,7 @@
   *  So I remember:
     - "A Night With Janice Joplin"
     - Sadé and The Outfield at the mysterious, not-yet-open festival across the street
+      * It turns out that the festival is called "in the lou," and it's a BBQ fest. I don't think those two facts mesh well.
 
 - My first concession to πράξις
 - First thing I learn is that Aurelia is in alpha
