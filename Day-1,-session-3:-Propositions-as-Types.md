@@ -18,3 +18,4 @@
 -- "Curry-Howard is a double-barreled name that predicts there will be other double-barreled names. Every good idea will be discovered twice: once by a logician and again by a type theorist [or computer scientist]." (Once as tragedy and later as farce?)
 -- "Most of you use programming languages that were *invented* [as opposed to *discovered*], *and you can tell*." Exhorts us to use discovered languages.
 -- Wadler uses examples from movies (Independence Day), concept of the multiverse, to claim that lambda-calculus is omniversal, not universal. The idea being that lambda-calculus is so fundamental, it underlies counterfactuals (though not counterpossibles).
+- "There are only two things wrong with 'Computer Science': 'computer' and 'science.' The first because it's not just about computers, and the second because a real science doesn't put 'science' in its name."
