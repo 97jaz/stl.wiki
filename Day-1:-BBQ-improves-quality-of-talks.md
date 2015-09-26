@@ -17,4 +17,20 @@ That last rule would be bizarre in the context of an imperative language, but in
 
 The great thing about using a logic language is that, after you write your program as a collection of rules and facts, you can automatically generate all possible outcomes, which is especially nice when you have the kinds of failure modes that come with distributed programming. The bad thing about using a logic language augmented with time is that you immediately have an infinite number of outcomes for any program you're likely to write, and, worse, each outcome itself can be infinitely large. We'd like to be able to enumerate only those outcomes that differ in *interesting* ways ("unique ultimate outcomes"), but we need to give up negation in our language to make that possible. This seems to be the direction Alvero's group has taken with their language Bloom, which has a number of concrete implementations as EDSLs. One of them, Bud, is embedded in Ruby, so it should be natural for MYHers to try out.
 
+[Peter Alvero's home page](http://www.cs.berkeley.edu/~palvaro/)
+[Dedalus: Datalog in Time and Space](http://www.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-173.html)
+[The Bloom Language](http://www.bloom-lang.net/)
+
 ---
+
+I stayed in the main theater for a talk on chemical computing. Carin Meier, unlike Peter Alvero, is not talking about her own research. She discovered this model of computing (which seems to date back to the mid '80s) after experiencing a moment of epiphany that somehow evokes both Archimedes and Keanu Reeves at the same time. She was outside, mowing her lawn, and she hit her head. The world resolved into little colored dots whirling all around her, and she said, "Whoa! The grass is computing. The trees are computing. Which they are." But instead of joining the Church of Wolfram ("It's cellular automata all the way down!™"), she found this research on chemical computing.
+
+The idea is to model computation as molecules floating around and occasionally colliding, in which case they may (or may not) react. Let's say you want to compute the maximum of a set of numbers. Make them all molecules and throw them into a soup along with some copies of a function F. If a number n collides with a copy of F, you get the combination `(F, n)`. If that combination collides with another number m, then, if n > m, the whole thing "hatches" into two separate molecules: F and n. Other collisions don't cause reactions. Then you just keep running this until you reach a stable state. At that point, there should only be one free number variable left, and it should be the maximum.
+
+Yes, we can compute the maximum of a set of numbers a whole lot faster than that. The attractive property of this model of computation is that it doesn't force any artificial sequential computation on us. (Computing the maximum of a set of numbers doesn't require us to look at the numbers in any particular order, so why should our algorithm depend on one?) Meier also presents a few other, slightly more involved, examples and suggests that chemical computing could be an elegant way to represent concurrent systems, especially ones that need to be fault-tolerant. It's intriguing if not quite convincing.
+
+---
+
+Again, I stayed in the main theater, this time for Phil Wadler's talk, "Propositions As Types." I probably shouldn't have gone to this one. Don't get me wrong -- it was excellent, but it was also intended as a kind of introduction to the mathematically elegant side of programming languages, the kind of thing that I've been stumbling my way through for years. As a result, this talk didn't contain much that I didn't already know.
+
+Wadler's talk 
