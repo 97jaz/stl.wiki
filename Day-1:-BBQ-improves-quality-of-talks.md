@@ -29,6 +29,10 @@ The idea is to model computation as molecules floating around and occasionally c
 
 Yes, we can compute the maximum of a set of numbers a whole lot faster than that. The attractive property of this model of computation is that it doesn't force any artificial sequential computation on us. (Computing the maximum of a set of numbers doesn't require us to look at the numbers in any particular order, so why should our algorithm depend on one?) Meier also presents a few other, slightly more involved, examples and suggests that chemical computing could be an elegant way to represent concurrent systems, especially ones that need to be fault-tolerant. It's intriguing if not quite convincing.
 
+Interesting fact: Meier's *nom de guerre* is "gigasquid," from which we can conclude that she is worth either one billion or 1,073,741,824 David Larabees (depending on whether we're using decimal or binary magnitudes). Her blog is called "Squid's Blog," from which we can conclude that she and David are required to duel.
+
+[Meier's slides](https://github.com/gigasquid/StrangeLoop2015)
+[Principles of Chemical Programming](http://pop-art.inrialpes.fr/~fradet/PDFs/RULE04.pdf)
 ---
 
 Again, I stayed in the main theater, this time for Phil Wadler's talk, "Propositions As Types." I probably shouldn't have gone to this one. Don't get me wrong -- it was excellent, but it was also intended as a kind of introduction to the mathematically elegant side of programming languages, the kind of thing that I've been stumbling my way through for years. As a result, this talk didn't contain much that I didn't already know.
