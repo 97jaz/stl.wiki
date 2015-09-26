@@ -37,4 +37,4 @@ Interesting fact: Meier's *nom de guerre* is "gigasquid," from which we can conc
 
 Again, I stayed in the main theater, this time for Phil Wadler's talk, "Propositions As Types." I probably shouldn't have gone to this one. Don't get me wrong -- it was excellent, but it was also intended as a kind of introduction to the mathematically elegant side of programming languages, the kind of thing that I've been stumbling my way through for years. As a result, this talk didn't contain much that I didn't already know.
 
-Wadler's talk 
+Wadler's talk serves two purposes: it's a historical introduction to the Curry-Howard isomorphism and and exhortation to use programming languages 
