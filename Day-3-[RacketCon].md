@@ -102,3 +102,6 @@ Why Racket?
 
 - Uses typed classes, which is a new feature of typed racket
 - A *little* bit of untyped code imposed an enormous performance penalty at the contract boundary
+
+---
+
