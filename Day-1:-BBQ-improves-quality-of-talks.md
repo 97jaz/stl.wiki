@@ -2,7 +2,7 @@
 
 I arrive at the conference venue (the Peabody Opera House) almost exactly at 9 am, ram a breakfast burrito down my gullet, rinse my tonsils with coffee, and steal into the morning keynote a mere five minutes late. It turns out to be one of the better sessions of the day.
 
-Thesis: keynote speeches are rarely any good. They too often feature either (a) a talented orator discoursing on a hopelessly vague or banal topic or else (b) an industry / academic luminary whose lambent name is meant to compensate for a wearisome prolixity or the lack of an interesting argument. Happily, this morning's speaker, Peter Alvero, was neither. He spoke (well) about his research on language-based approaches to distributed systems programming.
+Thesis: keynote speeches are rarely any good. They too often feature either (a) a talented orator discoursing on a hopelessly vague or banal topic or else (b) an industry / academic luminary whose lambent name is meant to compensate for a wearisome prolixity or the lack of an interesting argument. Happily, this morning's speaker, Peter Alvero, is neither. He speaks (well) about his research on language-based approaches to distributed systems programming.
 
 He starts on familiar ground: traditional distributed programming is too hard. (Fact: you can substitute some other word for "distributed" in the previous sentence and derive the starting point of someone else's conference speech. We tolerate this because it's true for nearly any meaningful substitution. Programming anything is too hard, assuming you care about correctness. Nevertheless, distributed programming is *even harder*. It has all sorts of novel ways to fail.)
 
