@@ -100,8 +100,8 @@ Strange loop has this thing called an "unsession." It's a talk that doesn't make
 
 I arrive (again) predictably late for a talk on the history of the concept of "type" in mathematical logic and computer science. The room is overfull. No joke, there are people sitting on the floor. There are people kneeling in front of people who are standing, so as not to block the latter's view. The talk is excellent. I have no idea why it wasn't a normal session. The speaker, Tomas Petricek, gives a history of types from Bertrand Russell to Alonzo Church to the present day (including the notion of dynamic types), invoking iconoclastic figures from the philosophy of science (viz., Feyerabend and Lakatos) to argue that we shouldn't try to enforce some normative definition of the term but let different conceptions of types butt up against one another. This is the only talk of the weekend that prompts me to approach the speaker afterwards and thank him. (I lie. I thanked Philip Wadler at RacketCon, but that's later.)
 
-[Against the definition of type](http://tomasp.net/blog/2015/against-types/)
-[What can programming language research learn from the philosophy of science?](http://tomasp.net/blog/2014/philosophy-pl/)
+- [Against the definition of type](http://tomasp.net/blog/2015/against-types/)
+- [What can programming language research learn from the philosophy of science?](http://tomasp.net/blog/2014/philosophy-pl/)
 
 Immediately after this talk, there's another in the same crowded room. It's on the CAP theorem, and it's also superb. This speaker distinguishes the CAP "theorem" of Brewer (which is not a theorem in any rigorous sense) from the actual theorem of Gilbert and Lynch and exposes a number of bizarre assumptions required by the latter's formalization. He points out that if we don't accept these assumptions, the proof doesn't work, and he recommends alternative (and more true-to-life) ways to think about consistency, availability, and partition tolerance.
 
