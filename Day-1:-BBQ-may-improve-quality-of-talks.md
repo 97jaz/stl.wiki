@@ -23,7 +23,7 @@ The great thing about using a logic language is that, after you write your progr
 
 ---
 
-I stayed in the main theater for a talk on chemical computing. Carin Meier, unlike Peter Alvero, is not talking about her own research. She discovered this model of computing (which seems to date back to the mid '80s) after experiencing a moment of epiphany that somehow evokes both Archimedes and Keanu Reeves at the same time. She was outside, mowing her lawn, and she hit her head. The world resolved into little colored dots whirling all around her, and she said, "Whoa! The grass is computing. The trees are computing. Which they are." But instead of joining the Church of Wolfram ("It's cellular automata all the way down!™"), she found this research on chemical computing.
+I remain in the main theater for a talk on chemical computing. Carin Meier, unlike Peter Alvero, is not talking about her own research. She discovered this model of computing (which seems to date back to the mid '80s) after experiencing a moment of epiphany that somehow evokes both Archimedes and Keanu Reeves at the same time. She was outside, mowing her lawn, and she hit her head. The world resolved into little colored dots whirling all around her, and she said, "Whoa! The grass is computing. The trees are computing. Which they are." But instead of joining the Church of Wolfram ("It's cellular automata all the way down!™"), she found this research on chemical computing.
 
 The idea is to model computation as molecules floating around and occasionally colliding, in which case they may (or may not) react. Let's say you want to compute the maximum of a set of numbers. Make them all molecules and throw them into a soup along with some copies of a function F. If a number n collides with a copy of F, you get the combination `(F, n)`. If that combination collides with another number m, then, if n > m, the whole thing "hatches" into two separate molecules: F and n. Other collisions don't cause reactions. Then you just keep running this until you reach a stable state. At that point, there should only be one free number variable left, and it should be the maximum.
 
@@ -36,9 +36,9 @@ Interesting fact: Meier's *nom de guerre* is "gigasquid," from which we can conc
 
 ---
 
-Again, I stayed in the main theater, this time for Phil Wadler's talk, "Propositions As Types." I probably shouldn't have gone to this one. It was excellent, but it was also intended as a kind of introduction to the mathematically elegant side of programming languages, the kind of thing that I've been stumbling my way through for years. As a result, this talk didn't contain much that I didn't already know.
+Again, I stay in the main theater, this time for Phil Wadler's talk, "Propositions As Types." I probably shouldn't have gone to this one. It's excellent, but it's also intended as a kind of introduction to the mathematically elegant side of programming languages, the kind of thing that I've been stumbling my way through for years. As a result, this talk doesn't contain much that I didn't already know.
 
-Wadler's talk serves two purposes: it's a historical introduction to the Curry-Howard isomorphism and an exhortation (to the audience) to use programming languages that are (as he puts it) *discovered*, rather than *invented*. He introduces this distinction near the start of his talk when he describes the three (not-so) competing definitions of effective computability offered in the '30s by Church, Gödel, and Turing. (At this point, I wrote in my notes: "HE'S COPYING MY TALK!") To recapitulate: Church defines computability in terms of lambda-definability. Gödel calls this "thoroughly unsatisfactory." He defines computability in terms of general recursive functions. Church proves the two formulations equivalent. Gödel starts to dislike his own formulation (because he apparently *really* dislikes Church's). Turing defines computability in terms of machines with a certain structure. Gödel likes this a lot. Turing also proves that his formulation is equivalent to Church's (and, thus, also to Gödel's). Gödel is finally accepts Church's (and his own) formulation.
+Wadler's talk serves two purposes: it's a historical introduction to the Curry-Howard isomorphism and an exhortation (to the audience) to use programming languages that are (as he puts it) *discovered*, rather than *invented*. He introduces this distinction near the start of his talk when he describes the three (not-so) competing definitions of effective computability offered in the '30s by Church, Gödel, and Turing. (At this point, I write in my notes: "HE'S COPYING MY TALK!") To recapitulate: Church defines computability in terms of lambda-definability. Gödel calls this "thoroughly unsatisfactory." He defines computability in terms of general recursive functions. Church proves the two formulations equivalent. Gödel starts to dislike his own formulation (because he apparently *really* dislikes Church's). Turing defines computability in terms of machines with a certain structure. Gödel likes this a lot. Turing also proves that his formulation is equivalent to Church's (and, thus, also to Gödel's). Gödel is finally accepts Church's (and his own) formulation.
 
 Three logicians / mathematicians all came up with different definitions of computability, and all turned out to be equivalent. Wadler takes this as a kind of evidence for the claim that mathematics is discovered, not invented. And the definition of computability is hardly the only occurrence of this sort of coincidence. Church's untyped lambda calculus is another form of Gentzen's natural deduction; Girard and Reynolds both discovered System F; Hindley and Milner both discovered the same type system (which now bears their names); modal logic finds expression in types as a theory of monads. These are all instances of the Curry-Howard isomorphism:
 - logical propositions correspond to types
@@ -63,7 +63,7 @@ On the way, I stop at a taco truck. I order a steak burrito. I'm informed that t
 
 I arrive at the next session predictably late. It's a talk (and a live-coding demo) of a new JS framework called Aurelia. I've heard it mentioned before. It's designed with ES6 features in mind, and I'm curious how it compares to Angular and Ember. What I get out of it is that it essentially is Angular, just cleaned up (for example, data binding is one way be default but can be made two-way) and using ES6. And that's when I leave. (Yes, I arrived late and left early. I am a terrible person.)
 
-I catch the tail-end of the Typed Clojure talk. Since Typed Clojure is based directly on Typed Racket, I don't expect to learn anything new, and I do not, though that's arguably because I arrive during the Q+A period.
+I catch the tail-end of the Typed Clojure talk. Since Typed Clojure is based directly on Typed Racket, I don't expect to learn anything new, and I do not, though that's probably because I arrive during the Q+A period.
 
 ---
 
@@ -77,3 +77,29 @@ And then there are the expert talks that are largely over my head like Zenna Tav
 
 ---
 
+I also don't have much to say about the next session I attend, which is on a caching framework called Pelikan, which the speaker, Yao Yue, wrote for Twitter. This one isn't over my head, and it's a fine talk, but it doesn't inspire many words. The skinny: Twitter uses a bunch of different caches, and it would be very nice if they had a uniform configuration language, predictable (and zero-overhead) logging, and a few other features. So, Yue wrote a framework and then actually ported several existing cache servers, included twemcache (Twitter's form of memcached) to this new framework.
+
+---
+
+I skip the evening keynote. I probably shouldn't, but I'm too tired at this point, and I *really* crave BBQ.
+
+Now, you might think I'd just go *across the street* to where a bonafide *BBQ festival* is in progress, but I've done *research*, and I know that there's a place a mere forty-minute walk from my hotel that has long lines every day -- and in a city that's been hemorrhaging humans since the 1950s, this is fairly astounding. The restaurant is called Pappy's Smokehouse, and the lines live up to the hype.
+
+*Ooh, is that a burn? Is Jon saying that the food doesn't live up to the hype?* Nah, not really. The food's good; it really is. But I have this gastric memory (wow, that sounds disgusting) of my time in Atlanta and the sublime perfection of Fat Matt's ribs. In all likelihood, they weren't that good. Nostalgia's a bastard. Anyhow, I don't get a change to sample Pappy's ribs. By the time I get to the front of the line, they're out of:
+- ribs
+- brisket
+- burnt ends
+- spicy sausage
+- turkey [?!]
+
+I order a pulled pork sandwich with baked beans and applesauce, and it's good. Worth the line? ...
+
+---
+
+Strange loop has this thing called an "unsession." It's a talk that doesn't make the main schedule, but the conference organizers find a place and a time for it regardless. The time is nighttime, and I'm not sure if I can endure more talks. But here's the thing: some of the unsessions sounds *really* interesting, so instead of walking back to my hotel, I walk to the hotel where the unsessions are happen.
+
+I arrive (again) predictably late for a talk on the history of the concept of "type" in mathematical logic and computer science. The room is overfull. No joke, there are people sitting on the floor. There are people kneeling in front of people who are standing, so as not to block the latter's view. The talk is excellent. I have no idea why it wasn't a normal session. The speaker gives a history of types from Bertrand Russell to Alonzo Church to the present day (including the notion of dynamic types), invoking iconoclastic figures from the philosophy of science (viz., Feyerabend and Lakatos) to argue that we shouldn't try to enforce some normative definition of the term but let different conceptions of types butt up against one another. This is the only talk of the weekend that prompts me to approach the speaker afterwards and thank him. (I lie. I thanked Philip Wadler at RacketCon, but that's later.)
+
+Immediately after this talk, there's another in the same crowded room. It's on the CAP theorem, and it's also superb. This speaker distinguishes the CAP "theorem" of Brewer (which is not a theorem in any rigorous sense) from the actual theorem of Gilbert and Lynch and exposes a number of bizarre assumptions required by the latter's formalization. He points out that if we don't accept these assumptions, the proof doesn't work, and he recommends alternative (and more true-to-life) ways to think about consistency, availability, and partition tolerance.
+
+Earlier in this journal, I suggested that Pappy's BBQ may not have been the transcendent gustatory experience I was hoping for, but after these talks, I need to consider seriously whether they were actually as good as I think, or if they were improved by having recently eaten some damned fine BBQ.
