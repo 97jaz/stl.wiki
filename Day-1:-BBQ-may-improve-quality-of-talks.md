@@ -77,7 +77,7 @@ And then there are the expert talks that are largely over my head like Zenna Tav
 
 ---
 
-I also don't have much to say about the next session I attend, which is on a caching framework called Pelikan, which the speaker, Yao Yue, wrote for Twitter. This one isn't over my head, and it's a fine talk, but it doesn't inspire many words. The skinny: Twitter uses a bunch of different caches, and it would be very nice if they had a uniform configuration language, predictable (and zero-overhead) logging, and a few other features. So, Yue wrote a framework and then actually ported several existing cache servers, included twemcache (Twitter's form of memcached) to this new framework.
+I also don't have much to say about the next session I attend, which is on a caching framework called Pelikan that the speaker, Yao Yue, wrote for Twitter. This one isn't over my head, and it's a fine talk, but it doesn't inspire many words. The skinny: Twitter uses a bunch of different caches, and it would be very nice if they had a uniform configuration language, predictable (and zero-overhead) logging, and a few other features. So, Yue wrote a framework and then actually ported several existing cache servers, included twemcache (Twitter's form of memcached) to this new framework.
 
 ---
 
