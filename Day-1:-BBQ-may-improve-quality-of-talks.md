@@ -61,7 +61,7 @@ On the way, I stop at a taco truck. I order a steak burrito. I'm informed that t
 
 ---
 
-I arrive at the next session predictably late. It's a talk (and a live-coding demo) of a new JS framework called Aurelia. I've heard it mentioned before. It's designed with ES6 features in mind, and I'm curious how it compares to Angular and Ember. What I get out of it is that it essentially is Angular, just cleaned up (for example, data binding is one way be default but can be made two-way) and using ES6. And that's when I leave. (Yes, I arrived late and left early. I am a terrible person.)
+I arrive at the next session predictably late. It's a talk (and a live-coding demo) of a new JS framework called Aurelia. I've heard it mentioned before. It's designed with ES6 features in mind, and I'm curious how it compares to Angular and Ember. What I get out of it is that it essentially is Angular, just cleaned up (for example, data binding is one-way by default but can be made two-way) and using ES6. And that's when I leave. (Yes, I arrived late and left early. I am a terrible person.)
 
 I catch the tail-end of the Typed Clojure talk. Since Typed Clojure is based directly on Typed Racket, I don't expect to learn anything new, and I do not, though that's probably because I arrive during the Q+A period.
 
