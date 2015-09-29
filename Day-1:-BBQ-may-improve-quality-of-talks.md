@@ -65,6 +65,8 @@ I arrive at the next session predictably late. It's a talk (and a live-coding de
 
 I catch the tail-end of the Typed Clojure talk. Since Typed Clojure is based directly on Typed Racket, I don't expect to learn anything new, and I do not, though that's probably because I arrive during the Q+A period.
 
+- [Aurelia](http://aurelia.io/)
+
 ---
 
 The next talk is on ideology (specifically, the kind of ideologies that affect programmers), and I'm beginning to distinguish between different kinds of talks at Strange Loop. There are talks by experts on their own research or software (e.g., Alvero and Wadler) and talks by non-experts (e.g., Meier and the author of this talk, Gary Bernhardt) on topics that interest them. I put myself squarely in the camp of the interested non-experts. I'm a dilettante. But when I'm at a conference, I want to hear from the experts, mainly because I want to hear from people who know more than I do. And that's the problem with this talk.
